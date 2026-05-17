@@ -1,0 +1,30 @@
+# Environment – never commit real secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Data cache (re-downloadable)
+data/dataset.json
+
+# NLTK data downloaded at runtime
+nltk_data/
