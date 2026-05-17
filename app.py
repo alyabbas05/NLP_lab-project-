@@ -117,9 +117,8 @@ def chat():
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))
     debug = os.environ.get("FLASK_DEBUG", "false").lower() == "true"
-    print(f"🚀 Starting server on http://127.0.0.1:{port}")
+    print(f"🚀 Starting server on http://127.0.0.1:{int(os.environ.get('PORT', 5000))}")
     if debug:
         print("⚠️  DEBUG MODE ENABLED - For development only!\n")
-    app.run(host="0.0.0.0", port=port, debug=debug)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)), debug=debug)
